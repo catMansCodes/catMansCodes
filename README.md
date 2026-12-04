@@ -13,7 +13,8 @@ Currently looking for an opportunity on **Spring Boot, Microservices, Kafka, MyS
 
 I specialize in designing and developing **high-performance backend systems** and **full-stack applications**, with a strong focus on clean architecture and real-world problem solving.
 
-https://catmanscodes.netlify.app/ 
+---
+Portfolio: https://catmanscodes.netlify.app/ 
 ---
 
 ## 💼 Professional Highlights
